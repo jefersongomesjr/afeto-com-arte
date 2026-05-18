@@ -49,7 +49,7 @@ export const COURSES = [
   {
     id: 1,
     title: 'Mamãe & Bebê',
-    description: 'Explore o sensorial e fortaleça o vínculo através do toque e da argila.',
+    description: 'Explore o sensorial e fortaleça o vínculo através do toque e da arte.',
     icon: 'favorite',
     image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBUBYVw5Bl-sGipZXLElKOPjUtZAVXmktcjM4ptVXX6sAw714MyZS5L2GKMcuz548Enq8OLvxwqUn9sUhYO8uPRgWSCwU8kKakRbM8_QwZSsybn_Qs_RaYv0Xm7DMr-cf8tEceBV-rEeLH7pHVcAm5RHN7iVC86FPbuBjeEdKuq2kvP78LQnUon6rzL2kkdBhNgVug4CsI56a2VTKMHPukTTX5vSTTDyLDyZMUDNmKd7WMyjoAqiauE2ZaClTNGs8eJnrgxlOaXiA',
   },
