@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Montserrat', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .organic-shape {
+    border-radius: 60% 40% 70% 30% / 40% 50% 60% 70%;
+  }
+  .soft-shadow {
+    box-shadow: 0 20px 40px -15px rgba(185, 0, 63, 0.12);
+  }
+  .watercolor-shadow {
+    box-shadow: 0 10px 30px -5px rgba(161, 58, 15, 0.15);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
